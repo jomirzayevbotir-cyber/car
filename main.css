@@ -1,0 +1,61 @@
+table, td, th{
+    border: 2px solid black;
+    border-collapse: collapse;
+    width: 600px;
+}
+.cat{
+    background-color: aqua;
+}
+ 
+
+.pen{
+    background-color: yellow;
+}
+
+.car{
+    background-color: yellow;
+}
+
+.red{
+background-color: yellow;
+}
+ 
+.men{
+    background-color: yellow;
+}
+
+.fun{
+    background-color: green;
+}
+
+.hot{
+    background-color: green;
+}
+
+.cup{
+    background-color: red;
+}
+
+.map{
+    background-color: green;
+}
+
+.bed{
+    background-color: green;
+}
+
+.hat{
+    background-color: red;
+}
+
+.run{
+    background-color: green;
+}
+
+.toy{
+    background-color: green;
+}
+
+.leg{
+    background-color: red;
+}
